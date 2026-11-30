@@ -1335,26 +1335,61 @@ gastrointestinal cancers, head and neck cancers, and metastatic cancers. From a 
       target="_blank" rel="noopener noreferrer">▶ Watch on Facebook</a></p>
 </div>
 				  
-	<!-- 4️⃣ Nexus TV – Ovarian Cancer Treatment -->
+
+<!-- 4️⃣ Nexus TV – Ovarian Cancer Treatment -->
 <div class="tv-box">
    <div class="tv-name">Nexus TV</div>
    <div class="topic-text">Ovarian Cancer Treatment Method</div>
-   <div class="video-wrapper">
-      <a href="https://www.facebook.com/reel/798895959295670/"
-         target="_blank" rel="noopener noreferrer"
-         aria-label="Watch Ovarian Cancer Treatment Method on Nexus TV">
+
+   <div class="video-wrapper" id="nexus-ovarian-video">
+
+      <div class="video-thumbnail"
+           onclick="loadNexusOvarianVideo()"
+           role="button"
+           tabindex="0"
+           aria-label="Play Ovarian Cancer Treatment video on Nexus TV"
+           onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();loadNexusOvarianVideo();}">
+
          <img
             src="/assets/ovarian-cancer-treatment-thumbnail.webp"
             alt="Ovarian Cancer Treatment Methods – Dr. Rubina Sultana on Nexus TV"
             width="1200" height="675"
             loading="lazy"
             style="width:100%;height:auto;display:block;">
+
          <span class="facebook-play-button">▶</span>
-      </a>
+      </div>
+
    </div>
-   <p><a href="https://www.facebook.com/reel/798895959295670/"
-      target="_blank" rel="noopener noreferrer">▶ Watch on Facebook</a></p>
+
+   <p>
+      <a href="https://www.facebook.com/reel/798895959295670/"
+         target="_blank" rel="noopener noreferrer">
+         ▶ Watch on Facebook
+      </a>
+   </p>
 </div>
+
+<script>
+function loadNexusOvarianVideo() {
+   const wrapper = document.getElementById('nexus-ovarian-video');
+
+   wrapper.innerHTML = `
+      <iframe
+         src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F798895959295670%2F&show_text=false"
+         width="100%"
+         height="100%"
+         style="border:none;overflow:hidden;aspect-ratio:16/9;"
+         scrolling="no"
+         frameborder="0"
+         allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+         allowfullscreen="true"
+         title="Ovarian Cancer Treatment Methods – Nexus TV">
+      </iframe>
+   `;
+}
+</script>
+
 				  
                   <!-- 3️⃣ Samakal News (YouTube – Privacy-Enhanced, Final Optimized Version) -->
                   <div class="tv-box">
