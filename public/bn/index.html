@@ -715,6 +715,33 @@
   ]
 }
 </script>
+
+<script>
+function loadFacebookVideo(wrapperId, reelId) {
+    const wrapper = document.getElementById(wrapperId);
+    if (!wrapper) return;
+
+    const iframe = document.createElement('iframe');
+
+    iframe.src =
+        'https://www.facebook.com/plugins/video.php?href=' +
+        encodeURIComponent(
+            'https://www.facebook.com/reel/' + reelId + '/'
+        ) +
+        '&show_text=false&autoplay=true';
+
+    iframe.title = 'Facebook video player';
+    iframe.setAttribute('allowfullscreen', 'true');
+    iframe.setAttribute('frameborder', '0');
+    iframe.setAttribute('scrolling', 'no');
+    iframe.setAttribute(
+        'allow',
+        'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share'
+    );
+
+    wrapper.replaceChildren(iframe);
+}
+</script>
  
 <!-- Microsoft Clarity Tracking Code -->
 <script type="text/javascript">
