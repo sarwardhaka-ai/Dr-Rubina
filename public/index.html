@@ -1272,6 +1272,7 @@ gastrointestinal cancers, head and neck cancers, and metastatic cancers. From a 
             <section id="media-interviews" aria-label="Television interviews and awareness programs by Dr. Rubina Sultana">
                <h3>🎥 Cancer awareness discussions by Dr. Rubina Sultana on National TV Channels</h3>
                <div class="tv-container">
+ 
  <!-- 1️⃣ Ekhon TV -->
 <div class="tv-box">
    <div class="tv-name">Ekhon TV</div>
@@ -1293,48 +1294,71 @@ gastrointestinal cancers, head and neck cancers, and metastatic cancers. From a 
    </p>
 </div>
 
+
 <!-- 5️⃣ Nexus TV – What is Ovarian Cancer -->
 <div class="tv-box">
    <div class="tv-name">Nexus TV</div>
    <div class="topic-text">What is Ovarian Cancer?</div>
-   <div class="video-wrapper">
-      <a href="https://www.facebook.com/reel/2188716744939881/"
-         target="_blank" rel="noopener noreferrer"
-         aria-label="Watch What is Ovarian Cancer on Nexus TV">
+
+   <div class="video-wrapper" id="nexus-ovarian-awareness">
+      <div class="video-thumbnail"
+           role="button"
+           tabindex="0"
+           aria-label="Play What is Ovarian Cancer video"
+           onclick="loadFacebookVideo('nexus-ovarian-awareness', '2188716744939881')"
+           onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();loadFacebookVideo('nexus-ovarian-awareness','2188716744939881');}">
+
          <img
             src="/assets/what-is-ovarian-cancer-thumbnail.webp"
             alt="What is Ovarian Cancer? Dr. Rubina Sultana on Nexus TV"
             width="1200" height="675"
             loading="lazy"
             style="width:100%;height:auto;display:block;">
+
          <span class="facebook-play-button">▶</span>
-      </a>
+      </div>
    </div>
-   <p><a href="https://www.facebook.com/reel/2188716744939881/"
-      target="_blank" rel="noopener noreferrer">▶ Watch on Facebook</a></p>
+
+   <p>
+      <a href="https://www.facebook.com/reel/2188716744939881/"
+         target="_blank" rel="noopener noreferrer">
+         ▶ Watch on Facebook
+      </a>
+   </p>
 </div>
-				  
-  <!-- 2️⃣ ATN News TV – Lung Cancer -->
+
+
+<!-- 2️⃣ ATN News TV – Lung Cancer -->
 <div class="tv-box">
    <div class="tv-name">ATN News TV</div>
    <div class="topic-text">Lung Cancer Awareness Program</div>
-   <div class="video-wrapper">
-      <a href="https://www.facebook.com/reel/588466000219527/"
-         target="_blank" rel="noopener noreferrer"
-         aria-label="Watch Lung Cancer Awareness Program on ATN News TV">
+
+   <div class="video-wrapper" id="atn-lung-cancer">
+      <div class="video-thumbnail"
+           role="button"
+           tabindex="0"
+           aria-label="Play Lung Cancer Awareness Program"
+           onclick="loadFacebookVideo('atn-lung-cancer', '588466000219527')"
+           onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();loadFacebookVideo('atn-lung-cancer','588466000219527');}">
+
          <img
             src="/assets/lung-cancer-awareness-thumbnail.webp"
             alt="Lung Cancer Awareness Program – Dr. Rubina Sultana on ATN News TV"
             width="1200" height="675"
             loading="lazy"
             style="width:100%;height:auto;display:block;">
+
          <span class="facebook-play-button">▶</span>
-      </a>
+      </div>
    </div>
-   <p><a href="https://www.facebook.com/reel/588466000219527/"
-      target="_blank" rel="noopener noreferrer">▶ Watch on Facebook</a></p>
+
+   <p>
+      <a href="https://www.facebook.com/reel/588466000219527/"
+         target="_blank" rel="noopener noreferrer">
+         ▶ Watch on Facebook
+      </a>
+   </p>
 </div>
-				  
 
 
 <!-- 4️⃣ Nexus TV – Ovarian Cancer Treatment -->
@@ -1342,10 +1366,13 @@ gastrointestinal cancers, head and neck cancers, and metastatic cancers. From a 
    <div class="tv-name">Nexus TV</div>
    <div class="topic-text">Ovarian Cancer Treatment Method</div>
 
-   <div class="video-wrapper">
-      <a href="https://www.facebook.com/reel/798895959295670/"
-         target="_blank" rel="noopener noreferrer"
-         aria-label="Watch Ovarian Cancer Treatment Method on Nexus TV">
+   <div class="video-wrapper" id="nexus-ovarian-treatment">
+      <div class="video-thumbnail"
+           role="button"
+           tabindex="0"
+           aria-label="Play Ovarian Cancer Treatment Method"
+           onclick="loadFacebookVideo('nexus-ovarian-treatment', '798895959295670')"
+           onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();loadFacebookVideo('nexus-ovarian-treatment','798895959295670');}">
 
          <img
             src="/assets/ovarian-cancer-treatment-thumbnail.webp"
@@ -1355,7 +1382,7 @@ gastrointestinal cancers, head and neck cancers, and metastatic cancers. From a 
             style="width:100%;height:auto;display:block;">
 
          <span class="facebook-play-button">▶</span>
-      </a>
+      </div>
    </div>
 
    <p>
@@ -1367,8 +1394,43 @@ gastrointestinal cancers, head and neck cancers, and metastatic cancers. From a 
 </div>
 
 
+<!-- Facebook video player function: add only once -->
+<script>
+function loadFacebookVideo(wrapperId, reelId) {
+   const wrapper = document.getElementById(wrapperId);
+
+   if (!wrapper) return;
+
+   const reelUrl = 'https://www.facebook.com/reel/' + reelId + '/';
+
+   const iframe = document.createElement('iframe');
+
+   iframe.src =
+      'https://www.facebook.com/plugins/video.php?href=' +
+      encodeURIComponent(reelUrl) +
+      '&show_text=false&autoplay=true';
+
+   iframe.title = 'Facebook video player';
+   iframe.width = '100%';
+   iframe.height = '100%';
+   iframe.setAttribute('frameborder', '0');
+   iframe.setAttribute('scrolling', 'no');
+   iframe.setAttribute('allowfullscreen', 'true');
+   iframe.setAttribute(
+      'allow',
+      'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share'
+   );
+   iframe.setAttribute('loading', 'lazy');
+
+   iframe.style.cssText =
+      'width:100%;aspect-ratio:16/9;height:auto;border:0;display:block;';
+
+   wrapper.replaceChildren(iframe);
+}
+</script>
+
 				  
-                  <!-- 3️⃣ Samakal News (YouTube – Privacy-Enhanced, Final Optimized Version) -->
+             <!-- 3️⃣ Samakal News (YouTube – Privacy-Enhanced, Final Optimized Version) -->
                   <div class="tv-box">
                      <div class="tv-name">Samakal News</div>
                      <div class="topic-text">Why Cancer Occurs? Symptoms & Prevention</div>
@@ -1386,39 +1448,41 @@ gastrointestinal cancers, head and neck cancers, and metastatic cancers. From a 
                   </div>
                                    
 
+
 <!-- 2️⃣ ATN News TV – Breast Cancer -->
 <div class="tv-box">
-  <div class="tv-name">ATN News TV</div>
-  <div class="topic-text">Breast Cancer | Dr. Rubina Sultana</div>
+   <div class="tv-name">ATN News TV</div>
+   <div class="topic-text">Breast Cancer | Dr. Rubina Sultana</div>
 
-  <div class="video-wrapper">
-    <a
-      href="https://www.facebook.com/reel/1481529546278469/"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Watch Dr. Rubina Sultana discuss breast cancer on ATN News TV on Facebook">
+   <div class="video-wrapper" id="atn-breast-cancer">
+      <div class="video-thumbnail"
+           role="button"
+           tabindex="0"
+           aria-label="Play Breast Cancer video on ATN News TV"
+           onclick="loadFacebookVideo('atn-breast-cancer', '1481529546278469')"
+           onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();loadFacebookVideo('atn-breast-cancer','1481529546278469');}">
 
-      <img
-        src="/assets/breast-cancer-thumbnail.webp"
-        alt="Dr. Rubina Sultana discussing breast cancer on ATN News TV"
-        width="1200"
-        height="675"
-        loading="lazy"
-        style="width:100%; height:auto; display:block;">
+         <img
+            src="/assets/breast-cancer-thumbnail.webp"
+            alt="Dr. Rubina Sultana discussing breast cancer on ATN News TV"
+            width="1200"
+            height="675"
+            loading="lazy"
+            style="width:100%;height:auto;display:block;">
 
-      <div class="facebook-play-button">▶</div>
-    </a>
-  </div>
+         <span class="facebook-play-button">▶</span>
+      </div>
+   </div>
 
-  <p>
-    <a
-      href="https://www.facebook.com/reel/1481529546278469/"
-      target="_blank"
-      rel="noopener noreferrer">
-      ▶ Watch on Facebook
-    </a>
-  </p>
+   <p>
+      <a href="https://www.facebook.com/reel/1481529546278469/"
+         target="_blank"
+         rel="noopener noreferrer">
+         ▶ Watch on Facebook
+      </a>
+   </p>
 </div>
+
 
 
     </div>
